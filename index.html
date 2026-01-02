@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cloths Shop</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background-color: #555;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            padding: 20px;
+        }
+        .products {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .card {
+            background-color: white;
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .card button {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .card button:hover {
+            background-color: #000;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cloths Shop</h1>
+    <p>Simple HTML & CSS Project</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Men</a>
+    <a href="#">Women</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Our Products</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x200" alt="T-Shirt">
+            <h3>T-Shirt</h3>
+            <p>Price: ₹499</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="card">
+            <img src="C:\Users\abc\Desktop\python\aaa.webp" alt="Jeans">
+            <h3>Jeans</h3>
+            <p>Price: ₹999</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/250x200" alt="Dress">
+            <h3>Dress</h3>
+            <p>Price: ₹1299</p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Cloths Shop | Made by Student</p>
+</footer>
+
+</body>
+</html>
